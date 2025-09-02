@@ -1,6 +1,6 @@
 // Word Guesser Game -- By Tanner Halpin
 // This project was made in Visual Studio. Use C++17 or higher. The goal of this game is to guess the randomly generated word, in which all the letters have been replaced by blank spaces
-// Version 1.0.0. Last update: August 30, 2025
+// Version 1.0.0. Last update: August 20, 2025
 
 #include <iostream>
 #include "Random.h"
@@ -155,4 +155,5 @@ int main()
 	session.guessLetters(guesses);
 
 	return 0;
+
 }
